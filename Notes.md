@@ -1,1 +1,2 @@
-Here you can see my notes on the project. 
+* Every vocabulary is stored in a MongoDB database. 
+* 
