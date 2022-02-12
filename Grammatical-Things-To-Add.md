@@ -1,0 +1,52 @@
+Grammatical things to add (DE):
+
+- [ ] Verben: Infinitiv
+- [ ] Verben: Konjugieren
+- [ ] Verben: a-/e-/i-Konjugation
+- [ ] Substantive: Deklinieren
+- [ ] Substantive: a-/o-Deklination
+- [ ] Verben: esse
+- [ ] Substantive: konsonantische Deklination
+- [ ] Verben: konsonantische Konjugation (→ Sprechvokale)
+- [ ] Verben: Modi (Indikativ, Imperativ)
+- [ ] Verben: Imperativ
+- [ ] Adjektive: der a-/o-Deklination
+- [ ] Substantive: auf -(e)r (siehe L. 9)
+- [ ] Verben: Imperfekt (→ Tempus-Zeichen, m-Person-Zeichen)
+- [ ] Verben: Perfekt (-v-, -u-, -s-)
+- [ ] Substantive: Neutra der konsonantischen Deklination (siehe L. 12)
+- [ ] Pronomen: Personal-Pronomen
+- [ ] Verben: Plusquamperfekt
+- [ ] Adjektive: der konsonantischen Deklination (→ n-endig)
+- [ ] Pronomen: Possessiv-Pronomen (reflexive)
+- [ ] Verben: Infinitiv Perfekt
+- [ ] Verben: Futur I
+- [ ] Pronomen: Interrogativ-Pronomen
+- [ ] Verben: ire
+- [ ] Pronomen: Relativ-Pronomen (qui, quae, quod)
+- [ ] Verben: velle, nolle
+- [ ] Verben: Futur II
+- [ ] Verben: kurzvokalische i-Konjugation
+- [ ] Verben: Komposita von esse (siehe L. 20)
+- [ ] Substantive: e-Deklination
+- [ ] Adjektive: Adverbien
+- [ ] Pronomen: Demonstrativ-Pronomen (hic, haec, hoc)
+- [ ] Verben: Passiv ....
+- [ ] Verben: PPP
+- [ ] Verben: Perfekt Passiv
+- [ ] Verben: Plusquamperfekt/Futur II Passiv
+- [ ] Verben: Präsens/Imperfekt/Futur I Passiv
+- [ ] Substantive: u-Deklination
+- [ ] Pronomen: Demonstrativ-Pronomen (ille, illa, illud)
+- [ ] Verben: PPA
+- [ ] Verben: Konjunktiv ....
+- [ ] Verben: Konjunktiv Präsens Aktiv/Passiv
+- [ ] Verben: Konjunktiv Perfekt Aktiv/Passiv
+- [ ] Verben: Konjunktiv Imperfekt Aktiv/Passiv
+- [ ] Verben: Konjunktiv Plusquamperfekt Aktiv/Passiv
+- [ ] Verben: ferre (und Komposita)
+- [ ] Verben: PFA
+- [ ] Verben: Infinitiv Futur Aktiv
+- [ ] Verben: Steigerungsformen (unregelmäßig, Adverbien)
+- [ ] Verben: Deponentien
+- [ ] Verben: Gerundium, Gerundivum
