@@ -6,7 +6,7 @@ Grammatical things to add (DE):
 - [x] Substantive: Deklinieren
 - [x] Substantive: a-/o-Deklination
 - [ ] Verben: esse
-- [ ] Substantive: konsonantische Deklination
+- [x] Substantive: konsonantische Deklination
 - [ ] Verben: konsonantische Konjugation (→ Sprechvokale)
 - [ ] Verben: Modi (Indikativ, Imperativ)
 - [ ] Verben: Imperativ
@@ -28,7 +28,7 @@ Grammatical things to add (DE):
 - [ ] Verben: Futur II
 - [ ] Verben: kurzvokalische i-Konjugation
 - [ ] Verben: Komposita von esse (siehe L. 20)
-- [ ] Substantive: e-Deklination
+- [x] Substantive: e-Deklination
 - [ ] Adjektive: Adverbien
 - [ ] Pronomen: Demonstrativ-Pronomen (hic, haec, hoc)
 - [ ] Verben: Passiv ....
@@ -36,7 +36,7 @@ Grammatical things to add (DE):
 - [ ] Verben: Perfekt Passiv
 - [ ] Verben: Plusquamperfekt/Futur II Passiv
 - [ ] Verben: Präsens/Imperfekt/Futur I Passiv
-- [ ] Substantive: u-Deklination
+- [x] Substantive: u-Deklination
 - [ ] Pronomen: Demonstrativ-Pronomen (ille, illa, illud)
 - [ ] Verben: PPA
 - [ ] Verben: Konjunktiv ....
