@@ -3,8 +3,8 @@ Grammatical things to add (DE):
 - [ ] Verben: Infinitiv
 - [ ] Verben: Konjugieren
 - [ ] Verben: a-/e-/i-Konjugation
-- [ ] Substantive: Deklinieren
-- [ ] Substantive: a-/o-Deklination
+- [x] Substantive: Deklinieren
+- [x] Substantive: a-/o-Deklination
 - [ ] Verben: esse
 - [ ] Substantive: konsonantische Deklination
 - [ ] Verben: konsonantische Konjugation (→ Sprechvokale)
